@@ -11,7 +11,7 @@
     <script>
         var num1 = Number(prompt("Enter 1st Value"))
         var num2 = Number(prompt("Enter 2nd Value"))
-        var op = prompt("Enter Operator + - * / %")
+        var op = prompt("Enter Operator + - * / % **")
         if (op == "+") {
             document.write("num1 + num2 = ", num1 + num2)
         }
@@ -22,7 +22,11 @@
             document.write("num1 * num2 = ", num1 * num2)
         }
         else if (op == "/") {
-            document.write("num1 / num2 = ", num1 / num2)
+            if (num2 == 0) {
+                document.write("Cannot divide by zero")
+            } else {
+                document.write("num1 / num2 = ", num1 / num2)
+            }
         }
         else if (op == "%") {
             document.write("num1 % num2 = ", num1 % num2)
@@ -31,7 +35,7 @@
             document.write("num1 ** num2 = ", num1 ** num2)
         }
         else {
-            document.write("Nothing")
+            document.write("Invalid operator")
         }
     </script>
 </body>
